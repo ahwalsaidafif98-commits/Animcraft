@@ -26,6 +26,7 @@ minecraft {
 processResources {
     inputs.property "version", project.version
     from(sourceSets.main.resources.srcDirs) {
-        include 'mcmod.info'
+        include "mcmod.info"
+        include "logo.png"
     }
 }
