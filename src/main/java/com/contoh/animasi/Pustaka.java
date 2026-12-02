@@ -41,7 +41,7 @@ public final class Pustaka {
         File folder = new File(dataMc, "animasi");
         File[] daftar = folder.listFiles();
         if (daftar == null) {
-            System.out.println("[AnimasiKarakter] Folder " + folder + " tidak ada; memakai animasi bawaan mod.");
+            System.out.println("[Waneknain Animation] Folder " + folder + " tidak ada; memakai animasi bawaan mod.");
             return;
         }
         for (File f : daftar) {
@@ -50,14 +50,14 @@ public final class Pustaka {
             try {
                 muatDari(f);
                 if (siap()) {
-                    System.out.println("[AnimasiKarakter] " + KLIP.size() + " animasi dimuat dari " + f.getName());
+                    System.out.println("[Waneknain Animation] " + KLIP.size() + " animasi dimuat dari " + f.getName());
                     return;
                 }
             } catch (Exception e) {
-                System.out.println("[AnimasiKarakter] Gagal membaca " + f.getName() + ": " + e);
+                System.out.println("[Waneknain Animation] Gagal membaca " + f.getName() + ": " + e);
             }
         }
-        System.out.println("[AnimasiKarakter] Tidak ada animasi yang cocok di " + folder + "; memakai animasi bawaan mod.");
+        System.out.println("[Waneknain Animation] Tidak ada animasi yang cocok di " + folder + "; memakai animasi bawaan mod.");
     }
 
     private static byte[] semua(InputStream in) throws IOException {

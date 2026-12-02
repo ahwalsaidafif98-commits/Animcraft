@@ -13,7 +13,7 @@ apply plugin: 'net.minecraftforge.gradle.forge'
 
 version = "1.0.0"
 group = "com.contoh.animasi"
-archivesBaseName = "AnimasiKarakter-1.8.9"
+archivesBaseName = "WaneknainAnimation-1.8.9"
 
 sourceCompatibility = targetCompatibility = '1.8'
 

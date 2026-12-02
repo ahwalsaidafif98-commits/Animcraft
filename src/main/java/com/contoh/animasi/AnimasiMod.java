@@ -4,7 +4,7 @@ import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
 
-@Mod(modid = "animasikarakter", name = "Animasi Karakter", version = "1.0.0",
+@Mod(modid = "waneknainanimation", name = "Waneknain Animation", version = "1.0.0",
         clientSideOnly = true, acceptedMinecraftVersions = "[1.8.9]")
 public class AnimasiMod {
 

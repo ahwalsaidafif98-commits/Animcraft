@@ -1,11 +1,11 @@
-ANIMASI KARAKTER - Minecraft 1.8.9 (Forge, sisi client)
+WANEKNAIN ANIMATION - Minecraft 1.8.9 (Forge, sisi client)
 
 Catatan: kode ini BELUM di-compile atau diuji di dalam game.
 
 CARA BUILD (lewat repository GitHub)
 1. Buat repository baru di GitHub, unggah SELURUH isi folder ini.
 2. Buka tab Actions > Build > Run workflow (atau otomatis setiap push).
-3. Setelah selesai, unduh artifact "AnimasiKarakter" (berisi file .jar).
+3. Setelah selesai, unduh artifact "WaneknainAnimation" (berisi file .jar).
 4. Salin .jar ke folder .minecraft/mods (Forge 1.8.9).
 
 Build belum pernah dijalankan. ForgeGradle 2.1 sudah tua, jadi jika
@@ -16,7 +16,7 @@ Mod membaca animasi langsung dari file .mcpack milik Anda; file pack
 tidak ikut dibundel (lisensinya All Rights Reserved).
 1. Buat folder ".minecraft/animasi".
 2. Salin file ReWave .mcpack ke folder itu (nama bebas).
-3. Jalankan game. Di log akan tertulis "[AnimasiKarakter] N animasi dimuat".
+3. Jalankan game. Di log akan tertulis "[Waneknain Animation] N animasi dimuat".
 Dipakai: diam, jalan, lari, lompat, jongkok diam, jongkok jalan.
 Tanpa file itu, mod memakai animasi bawaan buatan sendiri.
 Jika arah gerakan terasa terbalik, ubah tanda ROT_/POS_ di PemutarClip.java.
