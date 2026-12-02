@@ -28,6 +28,13 @@ public final class Animator {
         m.bipedLeftLeg.rotateAngleY = 0.0F;
         m.bipedRightLeg.rotateAngleZ = 0.0F;
         m.bipedLeftLeg.rotateAngleZ = 0.0F;
+        m.bipedHead.rotationPointX = 0.0F;
+        m.bipedHead.rotationPointZ = 0.0F;
+        m.bipedBody.rotationPointX = 0.0F;
+        m.bipedBody.rotationPointY = 0.0F;
+        m.bipedBody.rotationPointZ = 0.0F;
+        m.bipedRightLeg.rotationPointX = -1.9F;
+        m.bipedLeftLeg.rotationPointX = 1.9F;
         m.bipedRightArm.rotationPointX = -5.0F;
         m.bipedRightArm.rotationPointZ = 0.0F;
         m.bipedLeftArm.rotationPointX = 5.0F;
@@ -42,6 +49,8 @@ public final class Animator {
 
         EntityPlayer p = (EntityPlayer) entity;
         if (p.isPlayerSleeping()) return;
+        // Animasi dari pack Bedrock (jika file .mcpack ada di .minecraft/animasi)
+        if (PemutarClip.terapkan(m, limbAmount, age, p)) return;
 
         Status s = STATUS.get(entity);
         if (s == null) {

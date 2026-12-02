@@ -11,6 +11,16 @@ CARA BUILD (lewat repository GitHub)
 Build belum pernah dijalankan. ForgeGradle 2.1 sudah tua, jadi jika
 gagal, kirim log errornya agar bisa diperbaiki.
 
+ANIMASI DARI PACK BEDROCK (ReWave)
+Mod membaca animasi langsung dari file .mcpack milik Anda; file pack
+tidak ikut dibundel (lisensinya All Rights Reserved).
+1. Buat folder ".minecraft/animasi".
+2. Salin file ReWave .mcpack ke folder itu (nama bebas).
+3. Jalankan game. Di log akan tertulis "[AnimasiKarakter] N animasi dimuat".
+Dipakai: diam, jalan, lari, lompat, jongkok diam, jongkok jalan.
+Tanpa file itu, mod memakai animasi bawaan buatan sendiri.
+Jika arah gerakan terasa terbalik, ubah tanda ROT_/POS_ di PemutarClip.java.
+
 FITUR
 - Diam: bernapas
 - Jalan: badan berputar mengikuti langkah

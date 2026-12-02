@@ -10,6 +10,7 @@ public class AnimasiMod {
 
     @Mod.EventHandler
     public void postInit(FMLPostInitializationEvent event) {
+        Pustaka.muat(net.minecraft.client.Minecraft.getMinecraft().mcDataDir);
         Pemasang.pasangModelPemain();
         Pemasang.pasangItemRenderer();
         FMLCommonHandler.instance().bus().register(new AyunanSaatPakaiItem());
