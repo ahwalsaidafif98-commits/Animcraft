@@ -1,0 +1,24 @@
+ANIMASI KARAKTER - Minecraft 1.8.9 (Forge, sisi client)
+
+Catatan: kode ini BELUM di-compile atau diuji di dalam game.
+
+CARA BUILD (lewat repository GitHub)
+1. Buat repository baru di GitHub, unggah SELURUH isi folder ini.
+2. Buka tab Actions > Build > Run workflow (atau otomatis setiap push).
+3. Setelah selesai, unduh artifact "AnimasiKarakter" (berisi file .jar).
+4. Salin .jar ke folder .minecraft/mods (Forge 1.8.9).
+
+Build belum pernah dijalankan. ForgeGradle 2.1 sudah tua, jadi jika
+gagal, kirim log errornya agar bisa diperbaiki.
+
+FITUR
+- Diam: bernapas
+- Jalan: badan berputar mengikuti langkah
+- Lari: badan condong, ayunan tangan lebih lebar
+- Lompat/jatuh: pose tangan dan kaki
+- Orang pertama: ayunan terlihat saat block, makan, minum, memanah
+  (tahan klik kanan + klik kiri). Hanya visual di layar sendiri.
+
+Atur gaya gerak di Animator.java.
+Mungkin bentrok dengan mod animasi lain atau OptiFine.
+Cek aturan server sebelum memakainya di multiplayer.
